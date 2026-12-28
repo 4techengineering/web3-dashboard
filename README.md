@@ -27,7 +27,7 @@ User Browser
 ## Quick Start
 
 ```bash
-git clone https://github.com/4techno/web3-dashboard.git
+git clone https://github.com/4techengineering/web3-dashboard.git
 cd web3-dashboard
 npm install
 cp .env.example .env.local
